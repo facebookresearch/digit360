@@ -22,7 +22,7 @@ def generate_d360_group_actions(namespace: str, desc: Digit360Descriptor, image_
         name="serial_io",
         parameters=[
             {"port": desc.data},
-            {"reliiable_publisher": False},
+            {"reliable_publisher": False},
         ],
         output="screen",
         respawn=False,
